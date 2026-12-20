@@ -37,7 +37,7 @@ Token issuance or non-issuance is (beside claims in the token) just one way to c
 
 Make sure your clients enforce decisions correctly and ensure validation of `aud` (audience) and `azp` (authorized party) claims.
 
-If you are using a Keycloak adapter, make sure your clients are verifying the audience claim by enabling `verify-token-audience` in your [adapter config](https://www.keycloak.org/docs/latest/securing_apps/#_java_adapter_config).
+If you are using a Keycloak adapter, make sure your clients are verifying the audience claim by enabling `verify-token-audience` in your [adapter config](https://www.keycloak.org/securing-apps/overview).
 
 ## Protect all possible flows
 
